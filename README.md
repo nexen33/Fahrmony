@@ -24,7 +24,7 @@
       <img alt="v1.3.0 更新内容" src="https://github.com/user-attachments/assets/8792aed7-1bb0-401f-b6cc-3401830ac95e" />
     </td>
     <td valign="top">
-      <img alt="Image" src="https://github.com/user-attachments/assets/ea2fe3fa-846d-483a-947d-8a0b1cf4aeb6" />
+      <img alt="Image" src="https://github.com/user-attachments/assets/c1f90f4b-8494-4f47-9e9d-3e3881de241c" />
     </td>
   </tr>
 </table>
